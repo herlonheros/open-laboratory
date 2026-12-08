@@ -12,7 +12,7 @@ The semiotic grammar is conceived as a visual language through which the nature 
 
 The initial vocabulary consists of eight elements. Each denotes a function or nature of intellectual material, rather than a fixed stage of investigation. The visual reference below accompanies the textual definitions:
 
-![Eight initial symbols with their names. Definitions follow in the table.](./assets/vocabulary.svg)
+![Eight initial symbols with their names. Definitions follow in the table.](./_resources/assets/vocabulary.svg)
 
 The working meanings are:
 
@@ -42,7 +42,7 @@ A symbol may accompany a passage, a record, or an element in a diagram. In the d
 
 This is a retrospective reconstruction, not a verbatim contemporaneous record or a validation of the hypothesis. The working record retains the context and its connections. **The vocabulary is initial; the grammar of composition remains open to development.**
 
-> ![Author's Note](./assets/author-note.svg)
+> ![Author's Note](./_resources/assets/author-note.svg)
 >
 > *On visual and symbolic resources*
 >
@@ -56,7 +56,7 @@ This is a retrospective reconstruction, not a verbatim contemporaneous record or
 
 Non-linearity is not limited to the navigation of completed material. It is a principle of formation: ideas may emerge from several sources, intersect before becoming defined, branch into separate inquiries, or return to earlier formulations.
 
-![Illustrative network: two origins converge in an inquiry; the inquiry branches into two hypotheses and encounters a concept, with a possible return to the inquiry.](./assets/formation.svg)
+![Illustrative network: two origins converge in an inquiry; the inquiry branches into two hypotheses and encounters a concept, with a possible return to the inquiry.](./_resources/assets/formation.svg)
 
 *Illustrative formation network. Arrows describe possible paths of development, not a necessary order or formal implication.*
 
@@ -76,7 +76,7 @@ Intellectual genealogy preserves both the origins and the relationships of intel
 
 The network can represent directed genealogical relations alongside other forms of association. The following diagram uses hypothetical relationships to explore that distinction:
 
-![A network distinguishing documented origin and transformation from analogy, convergence and contradiction.](./assets/genealogy.svg)
+![A network distinguishing documented origin and transformation from analogy, convergence and contradiction.](./_resources/assets/genealogy.svg)
 
 *Illustrative relationships. The line conventions are exploratory, not adopted syntax.*
 
@@ -102,7 +102,7 @@ The architecture is itself an object of examination. Its symbols, categories, or
 
 Revision may be proposed, adopted, deferred, or rejected. The following diagram illustrates one possible pattern of examination, rather than a required sequence:
 
-![A current form is examined; a proposal may be adopted as a new version or deferred, and examination may recur.](./assets/reflexivity.svg)
+![A current form is examined; a proposal may be adopted as a new version or deferred, and examination may recur.](./_resources/assets/reflexivity.svg)
 
 When such a limitation becomes apparent, the architecture should allow the earlier configuration and the proposed change to remain distinguishable. A possible revision record would identify:
 
@@ -119,7 +119,7 @@ The Research Framework provides one instance: a document initially conceived as 
 
 Open Laboratory currently uses Markdown documents and separate visual assets within a repository. The structure may develop further as actual material accumulates. The following diagram explores how a single record might participate in multiple views:
 
-![One record connects through relations to chronological, conceptual and relational views, with visual devices across representations.](./assets/documentary-layers.svg)
+![One record connects through relations to chronological, conceptual and relational views, with visual devices across representations.](./_resources/assets/documentary-layers.svg)
 
 The proposed representational layers are:
 
