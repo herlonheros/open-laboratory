@@ -14,5 +14,8 @@ The methods I employ, the concepts I formulate, and the conclusions I reach are 
 
 Through this laboratory, I hope to make parts of my intellectual process accessible beyond their final results. Readers may encounter developed work alongside preliminary ideas, unresolved questions, and alternative explanations. Each belongs to a particular context and stage of development, and I welcome the questions, connections, and critical perspectives that may arise from them.
 
+<br><br>
+
 **Herlon Heros Vermeuln**  
-*Independent Researcher*
+*Independent Researcher*  
+*2026-12-08*
