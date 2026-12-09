@@ -11,7 +11,7 @@ Porter and Duff (1984) established the algebraic foundations for composing digit
 <br>
 
 $$
-C = \alpha F + (1 - \alpha)B \tag{1}
+C = \alpha F + (1 - \alpha)B \qquad\text{(1)}
 $$
 
 <br>
