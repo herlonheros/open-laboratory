@@ -2,7 +2,9 @@
   <img src="./assets/visual-integration.svg" width="120" alt="Two translucent violet forms intersecting.">
 </p>
 
-# Investigation 01
+# Visual–Artifact–Environment Integration in Conversational and Agentic AI Environments
+
+*Investigation 01*
 
 ## Where it began
 
@@ -27,7 +29,7 @@ What began as a moment of curiosity gradually developed into an investigation of
 
 ## How to Cite
 
-Vermeuln, H. H. (2026). *Investigation 01: Visual–Artifact–Environment Integration*. Open Laboratory. https://github.com/herlonheros/open-laboratory/tree/main/01-Investigations/01-Visual-Artifact-Environment-Integration
+Vermeuln, H. H. (2026). *Visual–Artifact–Environment Integration in Conversational and Agentic AI Environments*. Open Laboratory. https://github.com/herlonheros/open-laboratory/tree/main/01-Investigations/01-Visual-Artifact-Environment-Integration
 
 See [Rights and reuse](../../RIGHTS.md) for reproduction permissions.
 
