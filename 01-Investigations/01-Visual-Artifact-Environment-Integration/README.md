@@ -4,8 +4,6 @@
 
 # Visual–Artifact–Environment Integration in Conversational and Agentic AI Environments
 
-*Investigation 01*
-
 ## Where it began
 
 On December 6, 2026, at approximately 06:45 (UTC−3), while interacting with my Dot within ChatGPT, I encountered something that caught my attention. During a creative activity, an image depicting a translucent, glass-like plate had been generated. Upon opening it in the native image editor, I noticed that portions of the conversation itself were visible through the internal structure of the plate. What particularly intrigued me was not the presence of transparency in a generated image, but the way in which the artifact visually integrated with the very environment in which it had been created.

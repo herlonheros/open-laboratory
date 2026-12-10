@@ -10,7 +10,7 @@ Reading, scholarly discussion, and citation are encouraged. Cite the author, inv
 
 Non-commercial academic publications may reproduce the original scientific graphs expressly identified below, without prior permission, provided they are reproduced without alteration and accompanied by attribution and a link to the source. This permission applies only to rights held by the author.
 
-Investigation 01 — *Visual–Artifact–Environment Integration in Conversational and Agentic AI Environments*: the opacity-distribution graph within Figure 03 (excluding the artifact-derived grayscale map), and Figure 08 (model comparison).
+*Visual–Artifact–Environment Integration in Conversational and Agentic AI Environments*: the opacity-distribution graph within Figure 03 (excluding the artifact-derived grayscale map), and Figure 08 (model comparison).
 
 ## Other material
 
