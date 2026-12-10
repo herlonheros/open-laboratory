@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this work using the following metadata."
+title: "Open Laboratory"
+authors:
+  - family-names: Vermeuln
+    given-names: Herlon Heros
+repository-code: "https://github.com/herlonheros/open-laboratory"
+url: "https://github.com/herlonheros/open-laboratory"
+preferred-citation:
+  type: generic
+  title: "Open Laboratory"
+  authors:
+    - family-names: Vermeuln
+      given-names: Herlon Heros
+  year: 2026
+  url: "https://github.com/herlonheros/open-laboratory"

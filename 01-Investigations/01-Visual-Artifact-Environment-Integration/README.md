@@ -14,3 +14,21 @@ What began as a moment of curiosity gradually developed into an investigation of
 
 **Herlon Heros**  
 *2026-12-08*
+
+## Investigation
+
+1. [Observation](./01-Observation.md)
+2. [Inquiry](./02-Inquiry.md)
+3. [Background](./03-Background.md)
+4. [Methodology](./04-Methodology.md)
+5. [Findings](./05-Findings.md)
+6. [Discussion](./06-Discussion.md)
+7. [Further Exploration](./07-Further-Exploration.md)
+
+## How to Cite
+
+Vermeuln, H. H. (2026). *Investigation 01: Visual–Artifact–Environment Integration*. Open Laboratory. https://github.com/herlonheros/open-laboratory/tree/main/01-Investigations/01-Visual-Artifact-Environment-Integration
+
+See [Rights and reuse](../../RIGHTS.md) for reproduction permissions.
+
+[Return to Investigations](../README.md)
